@@ -7,5 +7,6 @@
 - Upstream source (reference only): `jwasham/awesome-cheatsheet`
 - PR target: this repository's own `master` branch only.
 - Upstream PR: **NOT OPENED**.
-- Scope: documentation-only lineage record; no runtime integration or deployment claim.
+- Upstream license: CC0-1.0, verified from upstream LICENSE: https://github.com/jwasham/awesome-cheatsheet/blob/master/LICENSE.
+- Scope: documentation-only lineage record; no source code or original README changed.
 - State at creation: OPEN / UNMERGED.
